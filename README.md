@@ -20,6 +20,9 @@
 
 ---
 
+> Fork of [realiti4/claude-swap](https://github.com/realiti4/claude-swap) by Onur Cetinkol.
+> This fork tracks upstream; personal build/config.
+
 Easily switch between multiple Claude accounts without logging out, or let it switch for you before you hit a rate limit. Track usage for every account in a live dashboard, and run accounts in parallel. Works with both the Claude Code CLI and the VS Code extension.
 
 ## Installation
@@ -470,6 +473,13 @@ pipx uninstall claude-swap
 
 [CONTRIBUTING.md](https://github.com/realiti4/claude-swap/blob/main/CONTRIBUTING.md) covers running from source, debugging, the tests and what a pull request should look like.
 
+## Credits
+
+- [realiti4/claude-swap](https://github.com/realiti4/claude-swap) by Onur Cetinkol: the original project and all of its code.
+
 ## License
 
-MIT
+MIT - see [LICENSE](LICENSE). Licensed under upstream's MIT license.
+
+---
+Made by [João Carmassi](https://github.com/joao-carmassi)
